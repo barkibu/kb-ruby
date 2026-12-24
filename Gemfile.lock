@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    barkibu-kb (1.4.0)
+    barkibu-kb (2.0.0)
       activemodel (>= 4.0.2)
       activerecord
       activesupport (>= 3.0.0)
@@ -13,8 +13,8 @@ PATH
       faraday_middleware
       i18n
       net-http-persistent (~> 4.0)
-    barkibu-kb-fake (1.4.0)
-      barkibu-kb (= 1.4.0)
+    barkibu-kb-fake (2.0.0)
+      barkibu-kb (= 2.0.0)
       countries
       sinatra
       webmock
