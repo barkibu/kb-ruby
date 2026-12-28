@@ -6,7 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [unreleased]
-- See diff: https://github.com/barkibu/kb-ruby/compare/v1.4.0...HEAD
+- See diff: https://github.com/barkibu/kb-ruby/compare/v2.0.0...HEAD
+
+## [2.0.0]
+- [Breaking changes] Remove `#iban`, `#update_iban` and `iban_last4` from `PetParent`: the Knowledge Base API no longer returns or accepts a pet parent's IBAN
+- Remove the /iban endpoints and `iban_last4` from the fake API
 
 ## [1.4.0]
 - Reuse connections to KB (keep-alive) with the stock faraday-net_http_persistent adapter. New runtime dependencies: `faraday-net_http_persistent ~> 1.2`, `net-http-persistent ~> 4.0` (4.0.8 accepts `connection_pool` 2.2.4 up to < 4). On by default; `KB.config.request.keep_alive = false` restores one connection per call. New `KB.config.request.idle_timeout` (default 30s, below the Heroku router's ~55s idle close).

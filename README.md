@@ -221,11 +221,6 @@ produces no http span at all. This span sees every phase.
   - returns all the KB::Referral associated with this pet parent
 - `referrers`
   - returns all the KB::Referral associated with any of the pet parent's pets
-- `iban`
-  - returns the IBAN of the pet parent
-- `update_iban`
-  - arg: `iban` string
-  - updates the IBAN of the pet parent and reloads the entity
 
 #### Assessment 📄
 
